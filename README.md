@@ -55,7 +55,7 @@ Compile the manuscript twice with pdfLaTeX from the repository root. No BibTeX p
 
 This research received no external funding. The authors declare that they have no known competing financial interests or personal relationships that could have influenced the work reported in this paper. The study uses secondary public incident records and Census data, with no participant recruitment or intervention. No formal institutional ethics approval or exemption is asserted.
 
-**AI assistance:** The revised manuscript, analysis code, frozen replication files and saved outputs are available at \url{https://github.com/pronob29/predictive-policing-spatial-audit-jdmdh}. The additional files identify the frozen analysis used for this article. The repository is versioned separately from the earlier implementation.
+**AI assistance:** An AI language assistant (OpenAI Codex) was used for manuscript drafting, language editing and LaTeX formatting, and assisted with code auditing, implementation of revised analyses, and regeneration of results and figures. The research concept and original study are the authors' contributions; the authors retain responsibility for the research design, analysis, results and conclusions.
 
 ## Provenance and reuse
 

@@ -1,11 +1,6 @@
 {
   "files": [
     {
-      "path": ".DS_Store",
-      "bytes": 10244,
-      "sha256": "b61e0d136f288553cf86114a7ebe7ff8c8532ae5a9a35b21d0f27c83196f778d"
-    },
-    {
       "path": ".gitignore",
       "bytes": 64,
       "sha256": "fba4c849925f20bc813271dabe2df01d9b3370f755c922f46f9030682ab14665"
@@ -77,8 +72,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5590,
-      "sha256": "65772a44e938b7e9dbdd14013d31e8cb56641ae6c8fce45961739acddbc5ae11"
+      "bytes": 5660,
+      "sha256": "b1a93dd18df46b593e1fa3206433f8903f9b1b4e92f751d7b3f6fad6d8f1be55"
     },
     {
       "path": "README_submission.md",
