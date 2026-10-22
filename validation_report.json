@@ -1,0 +1,15 @@
+{
+  "main_pdf_pages": 27,
+  "supplement_pdf_pages": 5,
+  "references": 28,
+  "preprint_references_retained": 23,
+  "result_tables_unchanged": true,
+  "confirmation_placeholders_remaining": false,
+  "numbered_replication_volumes": 8,
+  "all_additional_files_under_20MB": true,
+  "all_pdf_fonts_embedded": true,
+  "layout_review": "Revised availability and AI disclosure on page 17 rendered and inspected; unchanged scientific results and 27-page main manuscript.",
+  "scientific_analysis": "Unchanged from validated frozen reanalysis.",
+  "public_submission_performed": false,
+  "public_github_repository": "https://github.com/pronob29/predictive-policing-spatial-audit-jdmdh"
+}

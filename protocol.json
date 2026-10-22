@@ -1,0 +1,80 @@
+{
+  "status": "Specified before corrected main results; not externally preregistered",
+  "city_years": [
+    [
+      "Baltimore",
+      2017
+    ],
+    [
+      "Baltimore",
+      2018
+    ],
+    [
+      "Baltimore",
+      2019
+    ],
+    [
+      "Chicago",
+      2022
+    ]
+  ],
+  "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+  ],
+  "pilot_seed_excluded": 0,
+  "primary_outcomes": [
+    "Pooled February-December absolute detection-rate gap in percentage points",
+    "Total detected fraction"
+  ],
+  "secondary_outcomes": [
+    "Ratio of mean trajectory group detection rates",
+    "Monthly zero-detection counts",
+    "12x12 spatial Jensen-Shannon divergence",
+    "Three-group unweighted Gini, unnormalised maximum 2/3"
+  ],
+  "main_settings": {
+    "gan_optimizer_updates": 200,
+    "batch_size": 64,
+    "officers": 60,
+    "radius_ft": 700,
+    "per_officer_detection": 0.85,
+    "independent_citizen_reporting": 0.521
+  },
+  "observation_streams": {
+    "detected": "Previous-month simulated patrol detections",
+    "mixed": "Previous-month union of simulated patrol detections and independent citizen reports",
+    "reference": "All previous-month recorded incidents; informational reference, not underlying crime"
+  },
+  "uncertainty": "Bootstrap whole independent trajectories, paired by seed for contrasts; report Monte Carlo standard error. No independent-month inference. Twenty seeds is a computational budget, not a power claim; mean-gap MCSE above 0.5 percentage points is flagged.",
+  "data_scope": "Frozen user-supplied processed incident archive. Original raw extraction cannot be reconstructed exactly. Demographics rebuilt from official ACS 2019/2022 tables and matching tract geometries. No individual race is observed.",
+  "mitigation_design": "Baltimore 2019, rolling previous-month full incident reference. Matched raw, 30% simple group-balanced replacement and 30% CTGAN replacement; equal target labels must also match geographic tract category. Report infeasible runs explicitly. This does not estimate mitigation under endogenous feedback.",
+  "sensitivity_design": "Baltimore 2019, paired seeds 100-104, GAN and empirical allocator; detected stream for radius 400/1000/1500 ft, officers 30/90/120, per-officer p=0.5/0.95; mixed stream reporting p=0.3/0.8; common baseline settings above. Training-budget check GAN 1000 updates, all three streams, same five seeds. Exploratory comparisons, no multiplicity-adjusted significance claims.",
+  "mitigation_settings": {
+    "CTGAN_epochs": 200,
+    "maximum_real_fit_records_per_group": 600,
+    "batch_size": 500,
+    "pac": 10,
+    "log_frequency": false,
+    "replacement_fraction": 0.3,
+    "max_proposal_batches_per_group": 20
+  }
+}

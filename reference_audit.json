@@ -1,0 +1,182 @@
+{
+  "previous_draft_references": 12,
+  "preprint_references": 24,
+  "preprint_references_retained": 23,
+  "final_references": 28,
+  "references_in_citation_order": [
+    "ensign2018runaway",
+    "lum2016predict",
+    "richardson2019dirty",
+    "wu2024fairness",
+    "semsar2026comparative",
+    "goodfellow2014generative",
+    "xu2019modeling",
+    "selbst2019fairness",
+    "mohler2015randomized",
+    "ferguson2017policing",
+    "mehrabi2021survey",
+    "berk2021fairness",
+    "chouldechova2017fair",
+    "dressel2018accuracy",
+    "wang2023interpretable",
+    "zhang2018fairness",
+    "kim2021counterfactual",
+    "almasoud2025bias",
+    "hung2023ethics",
+    "ziosi2024contested",
+    "BPD2019",
+    "CPD2022",
+    "chicagoBoundary",
+    "ACS2022",
+    "censusGeography",
+    "BJS2022",
+    "barmanPreprint",
+    "githubRepository"
+  ],
+  "mapping": [
+    {
+      "preprint_key": "lum2016predict",
+      "final_key": "lum2016predict",
+      "final_reference_number": 2,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "ensign2018runaway",
+      "final_key": "ensign2018runaway",
+      "final_reference_number": 1,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "richardson2019dirty",
+      "final_key": "richardson2019dirty",
+      "final_reference_number": 3,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "goodfellow2014generative",
+      "final_key": "goodfellow2014generative",
+      "final_reference_number": 6,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "xu2019modeling",
+      "final_key": "xu2019modeling",
+      "final_reference_number": 7,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "mehrabi2021survey",
+      "final_key": "mehrabi2021survey",
+      "final_reference_number": 11,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "ziosi2024participatory",
+      "final_key": "ziosi2024contested",
+      "final_reference_number": 20,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "almasoud2024bias",
+      "final_key": "almasoud2025bias",
+      "final_reference_number": 18,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "wu2024fairness",
+      "final_key": "wu2024fairness",
+      "final_reference_number": 4,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "semsar2026comparative",
+      "final_key": "semsar2026comparative",
+      "final_reference_number": 5,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "ma2024counterfactual",
+      "final_key": "kim2021counterfactual",
+      "final_reference_number": 17,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "wang2023spatial",
+      "final_key": "wang2023interpretable",
+      "final_reference_number": 15,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "hung2023ethics",
+      "final_key": "hung2023ethics",
+      "final_reference_number": 19,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "chouldechova2017fair",
+      "final_key": "chouldechova2017fair",
+      "final_reference_number": 13,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "dressel2018accuracy",
+      "final_key": "dressel2018accuracy",
+      "final_reference_number": 14,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "ferguson2017policing",
+      "final_key": "ferguson2017policing",
+      "final_reference_number": 10,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "mohler2015randomized",
+      "final_key": "mohler2015randomized",
+      "final_reference_number": 9,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "berk2021fairness",
+      "final_key": "berk2021fairness",
+      "final_reference_number": 12,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "selbst2019fairness",
+      "final_key": "selbst2019fairness",
+      "final_reference_number": 8,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "zhang2018fairness",
+      "final_key": "zhang2018fairness",
+      "final_reference_number": 16,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "BPD2019",
+      "final_key": "BPD2019",
+      "final_reference_number": 21,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "CPD2022",
+      "final_key": "CPD2022",
+      "final_reference_number": 22,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "ACS2022",
+      "final_key": "ACS2022",
+      "final_reference_number": 24,
+      "disposition": "Retained with verified metadata and scoped claim"
+    },
+    {
+      "preprint_key": "pew2019reporting",
+      "final_key": null,
+      "final_reference_number": null,
+      "disposition": "Excluded: political-knowledge publication does not substantiate crime-reporting probability; replaced by BJS victimization source"
+    }
+  ]
+}
